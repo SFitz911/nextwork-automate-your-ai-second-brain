@@ -1,0 +1,2 @@
+# Sourdough starter basics
+My notes from the first two weeks. A starter is just flour and water that has caught wild yeast and bacteria. I feed mine once a day at room temperature, discarding most of it first. It's ready when it doubles within 6 to 8 hours of a feeding and smells pleasantly sour, not like nail polish. Whole wheat flour woke mine up faster than white flour did. Cold weather slows everything down, so I keep it near the oven light.

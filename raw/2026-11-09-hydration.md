@@ -1,0 +1,2 @@
+# Hydration and dough feel
+Hydration is the weight of water divided by the weight of flour. My first loaves were at 65 percent and easy to shape. At 78 percent the dough was sticky and slack, but the crumb came out open and glossy. Wet hands and a bench scraper helped more than adding flour. Whole wheat drinks more water, so the same recipe feels drier when I swap flours. Related: the starter matters too, because a very active starter loosens the dough over time.

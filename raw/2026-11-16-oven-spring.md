@@ -1,0 +1,2 @@
+# Oven spring and scoring
+Oven spring is the last burst of rise in the first ten minutes of baking. I get the most from a hot dutch oven with the lid on for 20 minutes, which traps steam so the crust stays stretchy. Scoring is a single confident slash about a centimetre deep at a shallow angle. Under-proofed loaves burst at the sides anyway, no matter how well I score. A loaf that spread flat usually means over-proofed dough or hydration too high for my flour.

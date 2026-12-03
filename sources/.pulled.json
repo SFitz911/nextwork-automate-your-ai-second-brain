@@ -1,0 +1,26 @@
+{
+  "sources/meetings/2026-12-02-planning.md": {
+    "ingested": true,
+    "pulled": "2026-12-03",
+    "raw": "raw/2026-12-02-planning.md",
+    "sha256": "8f403dececdcd4e5f16bcaddb41a9ff14d3580b5b055bc2fc368a26d0027aaa4"
+  },
+  "sources/messages/2026-12-01-dana.md": {
+    "ingested": true,
+    "pulled": "2026-12-03",
+    "raw": "raw/2026-12-01-dana.md",
+    "sha256": "0603fbb778ea1c73d8f1a3142a0b36cdec575a8e29845b7c724a229c687e7ea2"
+  },
+  "sources/messages/2026-12-02-supplier.md": {
+    "ingested": true,
+    "pulled": "2026-12-03",
+    "raw": "raw/2026-12-02-supplier.md",
+    "sha256": "c8d77f1e9c2f39bfdbab7feadba36d755ad0406abe511e036870c13c4cb70b03"
+  },
+  "sources/sessions/2026-12-03-downloads-audit-session.md": {
+    "ingested": true,
+    "pulled": "2026-12-03",
+    "raw": "raw/2026-12-03-downloads-audit-session.md",
+    "sha256": "f90d5993a570efc0ca5e38a6d3a88047b113ab048bc100ba8a1bd35a1ebf4072"
+  }
+}
